@@ -1,0 +1,6 @@
+{
+  "name": "أوراق",
+  "description": "مجلة ثقافية ومعمارية عربية مبنية على نظام تصميم هادئ بخطوط أميري وتجول.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

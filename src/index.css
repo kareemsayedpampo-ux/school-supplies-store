@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --store-canvas: #F8FAFC;
+  --store-surface: #FFFFFF;
+  --store-studio: #F3F5F8;
+  --store-border: #E2E8F0;
+  --store-text: #0F172A;
+  --store-muted: #475569;
+  --store-blue: #1E5A8A;
+  --store-blue-hover: #17466C;
+  --store-blue-soft: #EDF4FA;
+  --store-orange: #C2560A;
+  --store-orange-hover: #A84807;
+  --store-orange-soft: #FFF4EC;
+  --font-cairo: 'Cairo', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--store-canvas);
+    color: var(--store-text);
+    font-family: var(--font-cairo);
+    font-size: 16px;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--store-canvas);
+    color: var(--store-text);
+    font-family: var(--font-cairo);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--store-blue);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.headline-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
